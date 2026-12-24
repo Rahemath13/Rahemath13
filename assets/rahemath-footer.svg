@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 152" role="img" aria-labelledby="ft-t">
+  <title id="ft-t">Mohammad Rahemath — Profile Footer</title>
+  <defs>
+    <linearGradient id="ft-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11050A"/>
+      <stop offset="50%" stop-color="#1A0810"/>
+      <stop offset="100%" stop-color="#280C17"/>
+    </linearGradient>
+    <radialGradient id="ft-glow" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7D1E42" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#11050A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ft-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7D1E42" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#D68EA8"/>
+      <stop offset="50%" stop-color="#FAF2EE"/>
+      <stop offset="80%" stop-color="#D68EA8"/>
+      <stop offset="100%" stop-color="#7D1E42" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="ft-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#D68EA8" stroke-opacity="0.045" stroke-width="0.6"/>
+    </pattern>
+    <clipPath id="ft-clip">
+      <rect width="1200" height="152" rx="16"/>
+    </clipPath>
+    <filter id="ft-eglow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="ft-edgepath" d="M 16,1 L 1184,1 A 15,15 0 0 1 1199,16 L 1199,136 A 15,15 0 0 1 1184,151 L 16,151 A 15,15 0 0 1 1,136 L 1,16 A 15,15 0 0 1 16,1 Z" fill="none"/>
+  </defs>
+  <g clip-path="url(#ft-clip)">
+    <rect width="1200" height="152" fill="url(#ft-bg)"/>
+    <rect width="1200" height="152" fill="url(#ft-glow)"/>
+    <rect width="1200" height="152" fill="url(#ft-grid)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="150.5" rx="15" fill="none" stroke="#5A1D35" stroke-width="1.5"/>
+    <rect x="160" y="0.6" width="880" height="1.5" fill="url(#ft-line)" opacity="0.7"/>
+    <circle cx="600" cy="28" r="4" fill="#D68EA8">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="600" y="68" text-anchor="middle" fill="#FAF2EE" font-family="Georgia, 'Times New Roman', serif" font-size="20">Engineering intelligence. Deploying reliable AI systems.</text>
+    <rect x="300" y="84" width="600" height="1.2" fill="url(#ft-line)"/>
+    <text x="600" y="114" text-anchor="middle" fill="#EAC1D0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.6">MOHAMMAD RAHEMATH &#183; AI/ML ENGINEER</text>
+    <text x="600" y="135" text-anchor="middle" fill="#967683" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4">HYDERABAD, INDIA &#183; GITHUB.COM/RAHEMATH13</text>
+    <!-- Animated Glowing Edge Trace & Moving Points -->
+    <use href="#ft-edgepath" stroke="#EAC1D0" stroke-opacity="0.72" stroke-width="1.8" stroke-linecap="round"
+         stroke-dasharray="374 2302" filter="url(#ft-eglow)">
+      <animate attributeName="stroke-dashoffset" values="0;2676" dur="10.0s" repeatCount="indefinite"/>
+    </use>
+    <use href="#ft-edgepath" stroke="#FAF2EE" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round"
+         stroke-dasharray="205 2471">
+      <animate attributeName="stroke-dashoffset" values="1338;4014" dur="10.0s" repeatCount="indefinite"/>
+    </use>
+    <circle r="3.4" fill="#FAF2EE" filter="url(#ft-eglow)">
+      <animateMotion dur="10.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#ft-edgepath"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.8" fill="#D68EA8" filter="url(#ft-eglow)">
+      <animateMotion dur="10.0s" begin="-5.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#ft-edgepath"/>
+      </animateMotion>
+    </circle>
+  </g>
+</svg>

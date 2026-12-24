@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 118" role="img" aria-labelledby="wh-t">
+  <title id="wh-t">02 / Selected Work — Products, not assignments.</title>
+  <defs>
+    <linearGradient id="wh-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11050A"/>
+      <stop offset="50%" stop-color="#1A0810"/>
+      <stop offset="100%" stop-color="#280C17"/>
+    </linearGradient>
+    <radialGradient id="wh-glow" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7D1E42" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#11050A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wh-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7D1E42" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#D68EA8"/>
+      <stop offset="50%" stop-color="#FAF2EE"/>
+      <stop offset="80%" stop-color="#D68EA8"/>
+      <stop offset="100%" stop-color="#7D1E42" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="wh-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#D68EA8" stroke-opacity="0.045" stroke-width="0.6"/>
+    </pattern>
+    <clipPath id="wh-clip">
+      <rect width="1200" height="118" rx="14"/>
+    </clipPath>
+    <filter id="wh-eglow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="wh-edgepath" d="M 14,1 L 1186,1 A 13,13 0 0 1 1199,14 L 1199,104 A 13,13 0 0 1 1186,117 L 14,117 A 13,13 0 0 1 1,104 L 1,14 A 13,13 0 0 1 14,1 Z" fill="none"/>
+  </defs>
+  <g clip-path="url(#wh-clip)">
+    <rect width="1200" height="118" fill="url(#wh-bg)"/>
+    <rect width="1200" height="118" fill="url(#wh-glow)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="116.5" rx="13" fill="none" stroke="#5A1D35" stroke-width="1.2"/>
+    <text x="58" y="42" fill="#D68EA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2.4">02 / SELECTED WORK</text>
+    <text x="58" y="90" fill="#FAF2EE" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700">Products, not assignments<tspan fill="#D68EA8">.</tspan></text>
+    <text x="1142" y="84" text-anchor="end" fill="#C4A3B0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">CLICK ANY CARD &#8594; GITHUB</text>
+    <!-- Animated Glowing Edge Trace & Moving Points -->
+    <use href="#wh-edgepath" stroke="#EAC1D0" stroke-opacity="0.72" stroke-width="1.8" stroke-linecap="round"
+         stroke-dasharray="365 2246" filter="url(#wh-eglow)">
+      <animate attributeName="stroke-dashoffset" values="0;2611" dur="10.0s" repeatCount="indefinite"/>
+    </use>
+    <use href="#wh-edgepath" stroke="#FAF2EE" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round"
+         stroke-dasharray="200 2411">
+      <animate attributeName="stroke-dashoffset" values="1305;3916" dur="10.0s" repeatCount="indefinite"/>
+    </use>
+    <circle r="3.4" fill="#FAF2EE" filter="url(#wh-eglow)">
+      <animateMotion dur="10.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#wh-edgepath"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.8" fill="#D68EA8" filter="url(#wh-eglow)">
+      <animateMotion dur="10.0s" begin="-5.0s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear">
+        <mpath href="#wh-edgepath"/>
+      </animateMotion>
+    </circle>
+  </g>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="ab-t ab-d">
+  <title id="ab-t">01 / About Mohammad Rahemath</title>
+  <desc id="ab-d">About section with terminal profile card, bio, education, and impact highlights.</desc>
+  <defs>
+    <linearGradient id="ab-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11050A"/>
+      <stop offset="50%" stop-color="#1A0810"/>
+      <stop offset="100%" stop-color="#280C17"/>
+    </linearGradient>
+    <radialGradient id="ab-glow" cx="15%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7D1E42" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#11050A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ab-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7D1E42" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#D68EA8"/>
+      <stop offset="50%" stop-color="#FAF2EE"/>
+      <stop offset="80%" stop-color="#D68EA8"/>
+      <stop offset="100%" stop-color="#7D1E42" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="ab-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#D68EA8" stroke-opacity="0.045" stroke-width="0.6"/>
+    </pattern>
+    <clipPath id="ab-clip">
+      <rect width="1200" height="420" rx="18"/>
+    </clipPath>
+    <filter id="ab-eglow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="ab-edgepath" d="M 18,1 L 1182,1 A 17,17 0 0 1 1199,18 L 1199,402 A 17,17 0 0 1 1182,419 L 18,419 A 17,17 0 0 1 1,402 L 1,18 A 17,17 0 0 1 18,1 Z" fill="none"/>
+  </defs>
+  <g clip-path="url(#ab-clip)">
+    <rect width="1200" height="420" fill="url(#ab-bg)"/>
+    <rect width="1200" height="420" fill="url(#ab-glow)"/>
+    <rect width="1200" height="420" fill="url(#ab-grid)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="17" fill="none" stroke="#5A1D35" stroke-width="1.5"/>
+
+    <text x="58" y="48" fill="#D68EA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2.4">01 / ABOUT</text>
+    <text x="58" y="96" fill="#FAF2EE" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700">Hello, I'm Rahemath<tspan fill="#D68EA8">.</tspan></text>
+
+    <!-- Left: Terminal Profile Card -->
+    <rect x="58" y="120" width="540" height="264" rx="12" fill="#13060B" stroke="#8F3156" stroke-width="1"/>
+    <rect x="58" y="120" width="540" height="36" rx="12" fill="#230B15"/>
+    <rect x="58" y="144" width="540" height="12" fill="#230B15"/>
+    <line x1="58" y1="156" x2="598" y2="156" stroke="#5A1D35" stroke-width="1"/>
+    <circle cx="80" cy="138" r="4.5" fill="#C94B6D"/>
+    <circle cx="96" cy="138" r="4.5" fill="#D68EA8"/>
+    <circle cx="112" cy="138" r="4.5" fill="#7D1E42"/>
+    <text x="328" y="142" text-anchor="middle" fill="#C4A3B0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">~/rahemath/profile.py</text>
+    <text x="82" y="186" fill="#D68EA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">role       </text><text x="190" y="186" fill="#967683" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">:</text><text x="208" y="186" fill="#FAF2EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">AI/ML Engineer · GenAI · MLOps</text><text x="82" y="210" fill="#D68EA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">location   </text><text x="190" y="210" fill="#967683" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">:</text><text x="208" y="210" fill="#FAF2EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Hyderabad, Telangana, India</text><text x="82" y="234" fill="#D68EA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">education  </text><text x="190" y="234" fill="#967683" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">:</text><text x="208" y="234" fill="#FAF2EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">B.Sc. MPCS · Palamuru Univ. (2024)</text><text x="82" y="258" fill="#D68EA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">internship </text><text x="190" y="258" fill="#967683" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">:</text><text x="208" y="258" fill="#FAF2EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Ramana Soft Tech (Apr–Oct 2025)</text><text x="82" y="282" fill="#D68EA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">focus      </text><text x="190" y="282" fill="#967683" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">:</text><text x="208" y="282" fill="#FAF2EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Hybrid RAG · Multi-Agent · MCP</text><text x="82" y="306" fill="#D68EA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">stack      </text><text x="190" y="306" fill="#967683" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">:</text><text x="208" y="306" fill="#FAF2EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Python · LangGraph · FastAPI · Docker</text><text x="82" y="330" fill="#D68EA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">portfolio  </text><text x="190" y="330" fill="#967683" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">:</text><text x="208" y="330" fill="#FAF2EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">18 Public AI/ML &amp; Data Repos</text><text x="82" y="354" fill="#D68EA8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">status     </text><text x="190" y="354" fill="#967683" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">:</text><text x="208" y="354" fill="#FAF2EE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Building &amp; open to opportunities</text>
+
+    <!-- Right: Editorial Bio + 3 Metric Cards -->
+    <text x="636" y="148" fill="#FAF2EE" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">Building AI systems that stay grounded in real data.</text>
+    <text x="636" y="178" fill="#C4A3B0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">I'm an AI/ML Engineer focused on turning data, classical ML models,</text>
+    <text x="636" y="199" fill="#C4A3B0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">and Large Language Models into usable, deployable software — from</text>
+    <text x="636" y="220" fill="#C4A3B0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">Hybrid RAG assistants and multi-agent LangGraph workflows to</text>
+    <text x="636" y="241" fill="#C4A3B0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5">FastAPI services, MCP tool servers, and CI/CD-backed MLOps pipelines.</text>
+
+    <!-- 3 Big Serif Stat Boxes -->
+    <g>
+      <rect x="636" y="268" width="160" height="116" rx="12" fill="#1D0912" stroke="#5A1D35"/>
+      <text x="656" y="314" fill="#FAF2EE" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">7.3<tspan font-size="18" fill="#D68EA8">/10</tspan></text>
+      <text x="656" y="340" fill="#EAC1D0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8">B.SC. MPCS CGPA</text>
+      <text x="656" y="360" fill="#967683" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Palamuru Univ. &#183; 2024</text>
+
+      <rect x="810" y="268" width="160" height="116" rx="12" fill="#1D0912" stroke="#5A1D35"/>
+      <text x="830" y="314" fill="#FAF2EE" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">30<tspan font-size="22" fill="#D68EA8">%</tspan></text>
+      <text x="830" y="340" fill="#EAC1D0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8">FASTER PIPELINES</text>
+      <text x="830" y="360" fill="#967683" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">Ramana Soft Tech Intern</text>
+
+      <rect x="984" y="268" width="160" height="116" rx="12" fill="#1D0912" stroke="#5A1D35"/>
+      <text x="1004" y="314" fill="#FAF2EE" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700">18<tspan font-size="20" fill="#D68EA8">+</tspan></text>
+      <text x="1004" y="340" fill="#EAC1D0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="0.8">PUBLIC REPOS</text>
+      <text x="1004" y="360" fill="#967683" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11">ML &#183; GenAI &#183; MLOps &#183; BI</text>
+    </g>
+    <!-- Animated Glowing Edge Trace & Moving Points -->
+    <use href="#ab-edgepath" stroke="#EAC1D0" stroke-opacity="0.72" stroke-width="1.8" stroke-linecap="round"
+         stroke-dasharray="449 2760" filter="url(#ab-eglow)">
+      <animate attributeName="stroke-dashoffset" values="3209;0" dur="14.0s" repeatCount="indefinite"/>
+    </use>
+    <use href="#ab-edgepath" stroke="#FAF2EE" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round"
+         stroke-dasharray="246 2963">
+      <animate attributeName="stroke-dashoffset" values="4813;1604" dur="14.0s" repeatCount="indefinite"/>
+    </use>
+    <circle r="3.4" fill="#FAF2EE" filter="url(#ab-eglow)">
+      <animateMotion dur="14.0s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
+        <mpath href="#ab-edgepath"/>
+      </animateMotion>
+    </circle>
+    <circle r="2.8" fill="#D68EA8" filter="url(#ab-eglow)">
+      <animateMotion dur="14.0s" begin="-7.0s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear">
+        <mpath href="#ab-edgepath"/>
+      </animateMotion>
+    </circle>
+  </g>
+</svg>
